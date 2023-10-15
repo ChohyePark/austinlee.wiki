@@ -38,7 +38,7 @@ fullpage.js
 ![ㅇㄴㅇㄴㅇ 001](https://github.com/ChohyePark/algorithm/assets/122193843/f6482477-f439-40f7-9d8b-e6a61f32a5bb)
 
 #### 💡 img src 처리 
-img src로 정보를 불러오려고 하니 계속 undefined 문제가 생겼다. 그래서 data-responsive-src 로 불러왔더니 다행히 이미지 <br/>
+img src로 정보를 불러오려고 하니 undefined 문제가 생겼다. 그래서 data-responsive-src 정보를 불러왔더니 다행히 이미지 <br/>
 주소가 불러와졌다 하지만 저 긴~주소들이 전부 나왔다 😰 그래서 substring 함수를 통해서 원하는 첫번째 이미지 주소만 잘라냈다 <br/>
 
 전체 코드
@@ -70,22 +70,6 @@ img src로 정보를 불러오려고 하니 계속 undefined 문제가 생겼다
 ```
 #### 데이터 확인 
 <img width="800" alt="스크린샷 2023-10-15 오전 12 24 51" src="https://github.com/ChohyePark/algorithm/assets/122193843/b7d7519d-1a39-4efa-be76-98450eed1b77">
-
-
-
-
- 
-
-
-
-
-
-
-
-
-
-
- 
 
 
 ## Canvas 
